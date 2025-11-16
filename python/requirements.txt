@@ -1,0 +1,28 @@
+# PDF Processing
+PyPDF2==3.0.1
+pdfplumber==0.11.0
+chardet==5.2.0
+spacy==3.7.4; python_version < "3.13"
+
+# Named Entity Recognition
+gliner==0.2.9
+torch>=2.0.0
+
+# Image Processing
+Pillow==11.0.0
+
+# Data Processing (Python 3.13 compatible)
+pandas==2.2.3
+numpy==1.26.4
+
+# Web Framework (Python 3.13 compatible)
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.5
+python-multipart==0.0.18
+
+# Utilities
+requests==2.31.0
+
+# Model:
+#   python -m spacy download en_core_web_sm

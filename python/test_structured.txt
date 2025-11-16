@@ -1,0 +1,19 @@
+INVOICE DETAILS
+
+Invoice Number: INV-2024-001
+Date: 2024-11-15
+Customer Name: John Smith
+Total Amount: $1,250.00
+
+ITEMS:
+- Product A: $500.00
+- Product B: $750.00
+
+CUSTOMER INFO
+Email: john.smith@example.com
+Phone: 555-123-4567
+
+PAYMENT TABLE
+ID,Description,Amount
+1,Product A,500.00
+2,Product B,750.00
